@@ -1,0 +1,126 @@
+{
+  "pessoa": "Rafael (fictício)",
+  "metaMin": 480,
+  "noites": [
+    {
+      "data": "2026-11-30",
+      "deitou": "23:10",
+      "latenciaMin": 20,
+      "acordou": "06:40",
+      "despertares": 1,
+      "minutosAcordado": 10,
+      "qualidade": 4,
+      "cafeinaMg": 100,
+      "telaMin": 30,
+      "cochiloMin": 0
+    },
+    {
+      "data": "2026-12-01",
+      "deitou": "23:25",
+      "latenciaMin": 35,
+      "acordou": "06:35",
+      "despertares": 2,
+      "minutosAcordado": 15,
+      "qualidade": 3,
+      "cafeinaMg": 200,
+      "telaMin": 60,
+      "cochiloMin": 0
+    },
+    {
+      "data": "2026-12-02",
+      "deitou": "22:55",
+      "latenciaMin": 15,
+      "acordou": "06:30",
+      "despertares": 0,
+      "minutosAcordado": 0,
+      "qualidade": 5,
+      "cafeinaMg": 50,
+      "telaMin": 15,
+      "cochiloMin": 0
+    },
+    {
+      "data": "2026-12-03",
+      "deitou": "23:40",
+      "latenciaMin": 45,
+      "acordou": "06:45",
+      "despertares": 2,
+      "minutosAcordado": 20,
+      "qualidade": 3,
+      "cafeinaMg": 300,
+      "telaMin": 90,
+      "cochiloMin": 0
+    },
+    {
+      "data": "2026-12-04",
+      "deitou": "00:20",
+      "latenciaMin": 25,
+      "acordou": "08:10",
+      "despertares": 1,
+      "minutosAcordado": 10,
+      "qualidade": 4,
+      "cafeinaMg": 150,
+      "telaMin": 70,
+      "cochiloMin": 0
+    },
+    {
+      "data": "2026-12-05",
+      "deitou": "00:45",
+      "latenciaMin": 20,
+      "acordou": "09:00",
+      "despertares": 1,
+      "minutosAcordado": 5,
+      "qualidade": 4,
+      "cafeinaMg": 80,
+      "telaMin": 80,
+      "cochiloMin": 0
+    },
+    {
+      "data": "2026-12-06",
+      "deitou": "23:05",
+      "latenciaMin": 30,
+      "acordou": "06:40",
+      "despertares": 1,
+      "minutosAcordado": 15,
+      "qualidade": 3,
+      "cafeinaMg": 120,
+      "telaMin": 50,
+      "cochiloMin": 40
+    },
+    {
+      "data": "2026-12-07",
+      "deitou": "22:50",
+      "latenciaMin": 12,
+      "acordou": "06:25",
+      "despertares": 0,
+      "minutosAcordado": 0,
+      "qualidade": 5,
+      "cafeinaMg": 40,
+      "telaMin": 10,
+      "cochiloMin": 0
+    },
+    {
+      "data": "2026-12-08",
+      "deitou": "23:15",
+      "latenciaMin": 28,
+      "acordou": "06:35",
+      "despertares": 2,
+      "minutosAcordado": 12,
+      "qualidade": 3,
+      "cafeinaMg": 180,
+      "telaMin": 65,
+      "cochiloMin": 0
+    },
+    {
+      "data": "2026-12-09",
+      "deitou": "23:00",
+      "latenciaMin": 18,
+      "acordou": "06:30",
+      "despertares": 1,
+      "minutosAcordado": 8,
+      "qualidade": 4,
+      "cafeinaMg": 90,
+      "telaMin": 25,
+      "cochiloMin": 0
+    }
+  ]
+}
